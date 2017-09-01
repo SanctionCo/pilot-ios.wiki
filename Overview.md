@@ -1,1 +1,0 @@
-In the Pilot (iOS) Wiki you will find app design details and specifications. Feel free to look around while contributing, and if you have any questions, look at the Wiki first before opening an issue.
