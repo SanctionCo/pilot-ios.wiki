@@ -8,4 +8,4 @@ When a user is adding a service to their account for the first time, this is the
 6. With the user's auth tokens that Pilot gets from the callback, Pilot updates the user account in Thunder with the new OAuth keys.
 7. Pilot waits for a success from Thunder - on success, the user is taken back to the home screen with the new service enabled.
 
-![OAuth Flowchart](http://imgur.com/a/r3VWj)
+![OAuth Flowchart](http://i.imgur.com/mVifK0Q.png)
