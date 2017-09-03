@@ -2,5 +2,8 @@ In the Pilot (iOS) Wiki you will find app design details and specifications. Fee
 
 * [Feature Roadmap](https://github.com/SanctionCo/pilot-ios/projects/2?)
 
-## Design
+## Architecture
 * [OAuth](https://github.com/SanctionCo/pilot-ios/wiki/OAuth-Design)
+
+## UI Design
+* [UI Design Elements](https://github.com/SanctionCo/pilot-ios/wiki/UI-Design-Elements)
