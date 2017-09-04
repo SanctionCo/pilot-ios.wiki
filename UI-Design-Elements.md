@@ -12,6 +12,6 @@ Fonts:
 
 | Location         | Typeface           | Weight   |
 |:-------------|:-------------:|:-----:|
-| Headers (Page Titles, Welcome)      | SF UI Display | Regular |
+| Headers (Page Titles, Welcome)      | SF UI Display | Heavy |
 | Normal Text (Email/Password Placeholders, Post Text, Connected Accounts) | SF UI Text |  Regular |
 | Button Text (All buttons, New User/Cancel buttons on login pages) | SF UI Text |  Semibold |
