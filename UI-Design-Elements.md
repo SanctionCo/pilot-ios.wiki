@@ -4,7 +4,7 @@ Colors:
 |:-------------|:-------------:|:-----:|
 | Pilot Blue      | 017EB9 | 1, 126, 185 |
 | Sign Out/Disconnect Button    | D72E2E      |  215, 46, 46 |
-| Gray Text in Settings | 9A9A9A     |  154, 154, 154 |
+| All Gray Text in Settings | 8F8E94 | 143, 142, 148 |
 | White | FFFFFF | 255, 255, 255 |
 | Black | 000000 | 0, 0, 0 |
 
