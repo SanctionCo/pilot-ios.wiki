@@ -14,3 +14,4 @@
 |![#fcc276](https://placehold.it/15/fcc276/000000?text=+)<br>`dependencies`|The issue relates to code dependencies, such as the dependencies found in the `Podfile`. It can be related to bugs in dependencies or the need to upgrade.|The pull request upgrades a dependency or adds/removes dependencies.|
 |![#cc317c](https://placehold.it/15/cc317c/000000?text=+)<br>`question`|The issue is a question about the application.|N/A. Should not be used for pull requests.|
 |![#009688](https://placehold.it/15/009688/000000?text=+)<br>`testing`|The issue relates to unit tests or integration testing.|The pull request adds/removes unit tests or integration tests.|
+|![#2066bc](https://placehold.it/15/2066bc/000000?text=+)<br>`user interface`|The issue relates to a UI problem or feature.|The pull request focuses largely on the UI or UX.|
